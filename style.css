@@ -378,7 +378,6 @@ input,select{display:block;width:100%;margin-top:3px;padding:9px;border:1px soli
   content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:#c2a56b;transition:right .25s ease;
 }
 .guest-nav nav a:not(.btn):hover::after{right:0}
-
 /* =====================================================================
    GUEST PORTAL — DESIGN POLISH
    ===================================================================== */
